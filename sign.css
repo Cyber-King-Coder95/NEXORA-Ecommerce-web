@@ -1,0 +1,408 @@
+* {
+
+    padding: 0;
+    margin: 0;
+
+}
+
+main {
+
+    display: grid;
+
+}
+
+nav {
+
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 30px;
+    padding-right: 60px;
+
+}
+
+nav img {
+
+    width: 100px;
+    height: auto;
+
+}
+
+nav button {
+
+    background-color: rgb(170, 98, 236);
+    border: 2px solid rgb(170, 98, 236);
+    padding: 3px;
+    border-radius: 5px;
+
+
+}
+
+nav button a{
+
+    text-decoration: none;
+    color: black;
+
+}
+
+nav select {
+
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(170, 98, 236);
+
+}
+
+.navbutton {
+
+    display: flex;
+    gap: 20px;
+
+}
+
+select:hover {
+
+    box-shadow: 2px 2px 3px 3px rgba(173, 128, 215, 0.524);
+    transform: translateY(-3px);
+    transition: 0.25s;
+
+}
+
+button:hover {
+
+    box-shadow: 2px 2px 3px 3px rgba(173, 128, 215, 0.524);
+    transform: translateY(-3px);
+    transition: 0.25s;
+
+}
+
+/* nav part completed */
+
+.hero {
+
+    background-image: url("images/pic7.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 400px;
+    padding: 30px;
+
+}
+
+.hero h1 {
+
+    color: white;
+    font-size: 50px;
+    text-align: end;
+    margin-bottom: 20px;
+
+}
+
+.hero p {
+
+    color: white;
+    text-align: end;
+    font-size: 20px;
+
+}
+
+.herobutton {
+
+    display: flex;
+    justify-content: end;
+    margin-top: 30px;
+    margin-right: 30px;
+
+}
+
+.hero button {
+
+    width: 150px;
+    height: 60px;
+    background-color: rgb(170, 98, 236);
+    border-radius: 15px;
+    color: white;
+    font-size: 20px;
+    align-content: end;
+    
+}
+
+.hero button a{
+
+    text-decoration: none;
+    color: white;
+
+}
+
+/* content part----- */
+
+.middlecontent{
+
+    background-color: rgba(134, 134, 134, 0.584);
+    padding: 35px;
+    display: grid;
+    gap: 100px;
+
+}
+
+.content1{
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    font-size: 25px;
+
+}
+
+.content2{
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    font-size: 25px;
+
+}
+
+/* hero part completed */
+
+.signbg{
+
+    background-image: url("images/pic15.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 400px;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+#signbox{
+
+    width: 75%;
+    height: 65%;
+    border: 7px solid rgba(54, 42, 67,);
+    border-radius: 10px;
+    background-color: rgba(102, 87, 117, 0.85);
+    opacity: 0.85;
+    padding: 10px;
+    color: whitesmoke;
+    text-shadow: 2px 2px 3px white;
+
+}
+
+#signbox h2,h1{
+
+    margin-bottom: 10px;
+    margin-top: 5px;
+
+}
+
+#signbox input{
+
+    width: 85%;
+    height: 5vh;
+    border-radius: 5px;
+
+}
+
+#signbox input:hover{
+
+    width: 90%;
+    height: 6vh;
+    transition: 0.85s;
+    box-shadow: 3px 3px 3px 2px rgb(81, 63, 81);
+
+}
+
+#signbutton{
+
+    display: flex;
+    justify-content: center;
+
+}
+
+#signbutton button{
+
+    width: 20%;
+    height: 7vh;
+    background-color: rgb(170, 98, 236);
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+}
+
+#signbutton button a{
+
+    text-decoration: none;
+    color: white;
+
+}
+
+
+/* TABLET RESPONSIVENESS */
+@media (max-width: 768px) {
+
+    nav {
+        padding: 10px 20px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .navbutton {
+        gap: 10px;
+    }
+
+    .hero {
+        height: auto;
+        min-height: 350px;
+        padding: 25px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .middlecontent {
+        padding: 25px;
+        gap: 40px;
+    }
+
+    .content1,
+    .content2 {
+        font-size: 20px;
+        flex-wrap: wrap;
+    }
+
+    .content1 img,
+    .content2 img {
+        max-width: 45%;
+        height: auto;
+    }
+
+    .signbg {
+        height: auto;
+        min-height: 400px;
+        padding: 25px;
+    }
+
+    #signbox {
+        width: 90%;
+        height: auto;
+        padding: 20px;
+    }
+
+    #signbox input {
+        width: 90%;
+    }
+
+    #signbutton button {
+        width: 35%;
+    }
+}
+
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 480px) {
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .navbutton {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        height: auto;
+        min-height: 300px;
+        padding: 20px 15px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .hero p {
+        font-size: 15px;
+        text-align: center;
+    }
+
+    .herobutton {
+        justify-content: center;
+        margin: 25px 0 0;
+    }
+
+    .hero button {
+        width: 130px;
+        height: 50px;
+        font-size: 16px;
+    }
+
+    .middlecontent {
+        padding: 20px 15px;
+        gap: 30px;
+    }
+
+    .content1,
+    .content2 {
+        flex-direction: column;
+        text-align: center;
+        justify-content: center;
+        font-size: 17px;
+    }
+
+    .content1 img,
+    .content2 img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .signbg {
+        height: auto;
+        min-height: 350px;
+        padding: 15px;
+    }
+
+    #signbox {
+        width: 100%;
+        height: auto;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    #signbox h1 {
+        font-size: 23px;
+    }
+
+    #signbox h2 {
+        font-size: 19px;
+    }
+
+    #signbox input {
+        width: 100%;
+        height: 40px;
+        box-sizing: border-box;
+    }
+
+    #signbutton button {
+        width: 60%;
+        height: 45px;
+    }
+}

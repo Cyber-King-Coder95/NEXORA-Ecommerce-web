@@ -1,0 +1,389 @@
+* {
+
+    margin: 0;
+    padding: 0;
+
+}
+
+nav {
+
+    display: flex;
+    background-color: black;
+    color: white;
+    justify-content: space-around;
+    gap: 130px; 
+
+}
+
+#navtext{
+
+    display: flex;
+    justify-content: space-between;
+
+}
+
+#navtext img{
+
+    margin-right: 65px;
+
+}
+
+ul {
+
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    margin-top: 12px;
+
+}
+
+nav a {
+
+    text-decoration: none;
+    color: white;
+
+}
+
+nav img {
+
+    width: 100px;
+    height: auto;
+
+}
+
+nav input{
+
+    border-radius: 5px;
+    height: 20px;
+    margin-top: 10px;
+
+}
+
+nav input:hover{
+
+    width: 210px;
+    animation: streach;
+    animation-duration: 1s;
+
+}
+
+@keyframes streach {
+
+    0%{
+        width: 171px;
+    }
+
+    100%{
+        width: 210px;
+    }
+    
+}
+
+nav form button{
+
+    width: 22px;
+    height: 22px;
+    background-color: rgb(170, 98, 236);
+    border-radius: 5px;
+
+}
+
+nav input:hover{
+
+    box-shadow: 1px 1px 1px 1px rgb(170, 98, 236);
+    transition: 0.75s;
+
+}
+
+#logo {
+
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+
+}
+
+ul a:hover{
+
+    text-shadow: 5px 5px 3px rgb(255, 255, 255);
+    font-size: 20px;
+    transition-duration: 1s;
+
+}
+
+/* hearder part completed */
+
+.content{
+
+    display: grid;
+    padding: 10px;
+
+}
+
+.card{
+
+    width: 97%;
+    height: 60vh;
+    border: 5px solid white;
+    border-radius: 15px;
+    padding: 5px;
+    margin-top: 15px;
+    display: flex;
+    box-shadow: 5px 5px 5px 5px gray;
+    gap: 10px;
+
+}
+
+.card img{
+
+    width: 25vw;
+    height: 55vh;
+    border-radius: 5%;
+
+}
+
+.cardtext h3{
+
+    font-weight: 5;
+
+}
+
+.cardtext i{
+
+    font-size: 13px;
+    color: orange;
+
+}
+
+.cardtext h1{
+
+    font-size: 45px;
+    font-weight: 10;
+    margin-top: 5px;
+    margin-bottom: 5px;
+
+}
+
+.cardbutton{
+
+    display: grid;
+
+}
+
+.cardbutton button{
+
+    margin-top: 10px;
+    width: 100%;
+    height: 7vh;
+    border-radius: 20px;
+
+}
+
+.button1{
+
+    background-color: white;
+
+}
+
+.button1 a{
+
+    color: black;
+    text-decoration: none;
+
+
+}
+
+.button2{
+
+    background-color: rgb(170, 98, 236);
+    color: white;
+
+}
+
+button:hover {
+
+    box-shadow: 2px 2px 3px 3px rgba(173, 128, 215, 0.524);
+    transform: translateY(-2px);
+    transition: 0.25s;
+
+}
+
+footer{
+
+    display: flex;
+    background-color: black;
+    color: white;
+    justify-content: space-around;
+    margin-top: 20px;
+    padding: 20px;
+
+}
+
+#footimg{
+
+  width: 20%;
+  padding: 13px;
+
+}
+
+#footimg img{
+
+    width: 70%;
+    height: 90%;
+
+}
+
+#footaccess{
+
+    display: grid;
+    gap: 0;
+
+}
+
+#footaccess a{
+
+    text-decoration: none;
+    color: white;
+
+}
+
+#media{
+
+    display: grid;
+
+}
+
+
+/* TABLET RESPONSIVENESS */
+@media (max-width: 768px) {
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        padding: 10px;
+    }
+
+    #navtext {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #navtext img {
+        margin-right: 0;
+    }
+
+    ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .card {
+        width: 95%;
+        height: auto;
+        min-height: 350px;
+    }
+
+    .card img {
+        width: 35%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .cardtext h1 {
+        font-size: 32px;
+    }
+
+    .cardbutton button {
+        height: 45px;
+    }
+
+    footer {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    #footimg {
+        width: 40%;
+    }
+}
+
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 480px) {
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    ul {
+        gap: 12px;
+        font-size: 13px;
+    }
+
+    nav input {
+        width: 160px;
+    }
+
+    .content {
+        padding: 10px;
+    }
+
+    .card {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        flex-direction: column;
+        align-items: center;
+        padding: 12px;
+        gap: 15px;
+    }
+
+    .card img {
+        width: 100%;
+        height: 220px;
+        object-fit: contain;
+    }
+
+    .cardtext {
+        width: 100%;
+    }
+
+    .cardtext h1 {
+        font-size: 27px;
+    }
+
+    .cardtext h3 {
+        font-size: 16px;
+    }
+
+    .cardtext p {
+        font-size: 14px;
+    }
+
+    .cardbutton {
+        width: 100%;
+    }
+
+    .cardbutton button {
+        width: 100%;
+        height: 45px;
+    }
+
+    footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    #footimg {
+        width: 80%;
+    }
+
+    #footimg img {
+        width: 60%;
+    }
+}
+

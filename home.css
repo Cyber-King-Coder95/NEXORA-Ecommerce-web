@@ -1,0 +1,522 @@
+* {
+
+    margin: 0;
+    padding: 0;
+
+}
+
+nav {
+
+    display: flex;
+    background-color: black;
+    color: white;
+    justify-content: space-around;
+    gap: 130px; 
+
+}
+
+#navtext{
+
+    display: flex;
+    justify-content: space-between;
+
+}
+
+#navtext img{
+
+    margin-right: 65px;
+
+}
+
+ul {
+
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    margin-top: 12px;
+
+}
+
+nav a {
+
+    text-decoration: none;
+    color: white;
+
+}
+
+nav img {
+
+    width: 100px;
+    height: auto;
+
+}
+
+nav input{
+
+    border-radius: 5px;
+    height: 20px;
+    margin-top: 10px;
+
+}
+
+nav input:hover{
+
+    width: 210px;
+    animation: streach;
+    animation-duration: 1s;
+
+}
+
+@keyframes streach {
+
+    0%{
+        width: 171px;
+    }
+
+    100%{
+        width: 210px;
+    }
+    
+}
+
+nav form button{
+
+    width: 22px;
+    height: 22px;
+    background-color: rgb(170, 98, 236);
+    border-radius: 5px;
+
+}
+
+nav input:hover{
+
+    box-shadow: 1px 1px 1px 1px rgb(170, 98, 236);
+    transition: 0.75s;
+
+}
+
+#logo {
+
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+
+}
+
+ul a:hover{
+
+    text-shadow: 5px 5px 3px rgb(255, 255, 255);
+    font-size: 20px;
+    transition-duration: 1s;
+
+}
+
+/* hearder part completed */
+
+#hero {
+
+    background-image: url("images/pic2.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: auto;
+    padding: 60px;
+    color: white;
+
+}
+
+#herotext h1{
+
+    font-size: 60px;
+
+}
+
+#herotext h5{
+
+    font-size: 17px;
+    margin-top: 5px;
+
+}
+
+#hero button{
+
+    margin-top: 50px;
+    background-color: rgb(170, 98, 236);
+    width: 150px;
+    height: 60px;
+    border-radius: 15px;
+    color: white;
+
+}
+
+#hero a{
+
+    text-decoration: none;
+    color: white;
+
+}
+
+#hero button:hover {
+
+    box-shadow: 2px 2px 3px 3px rgba(173, 128, 215, 0.524);
+    transform: translateY(-3px);
+    transition: 0.25s;
+
+}
+
+/* hero part completed */
+
+#cardbox{
+
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.card{
+
+    width: 13%;
+    height: 35vh;
+    border: 5px solid white;
+    border-radius: 10%;
+    padding: 5px;
+    margin-top: 15px;
+    display: grid;
+    box-shadow: 5px 5px 5px 5px gray;
+
+}
+
+.card a{
+
+    text-decoration: none;
+    color: black;
+
+}
+
+.card img{
+
+    width: 100%;
+    border-radius: 10%;
+
+}
+
+#imghead{
+
+    margin-top: 15px;
+    margin-left: 18px;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+#imghead select{
+
+    margin-right: 18px;
+    border: none;
+
+}
+
+#imghead select:hover{
+
+    text-shadow: 2px 2px 2px grey;
+    transition: 0.75s;
+
+}
+
+.card:hover{
+
+    transform: translateY(-10px);
+    transition: 0.5s;
+
+}
+
+.reviewcard{
+
+    width: 25%;
+    height: 50vh;
+    border: 5px solid white;
+    border-radius: 10%;
+    padding: 5px;
+    margin-top: 15px;
+    display: grid;
+    box-shadow: 5px 5px 5px 5px gray;
+
+}
+
+.reviewcard img{
+
+    width: 50%;
+    height: 28vh;
+    border-radius: 50%;
+    border: 3px solid black;
+
+}
+
+.acc{
+
+    display: flex;
+    justify-content: center;
+    height: 30vh;
+
+}
+
+.acctext{
+
+    display: grid;
+    justify-content: center;
+    height: 5vh;
+
+}
+
+.star{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+#reviewbox{
+
+    display: flex;
+    justify-content: space-around;
+
+}
+
+#reviewhead{
+
+    margin-top: 20px;
+    margin-bottom: 5px;
+    margin-left: 25px;
+
+}
+
+footer{
+
+    display: flex;
+    background-color: black;
+    color: white;
+    justify-content: space-around;
+    margin-top: 20px;
+    padding: 20px;
+
+}
+
+#footimg{
+
+  width: 20%;
+  padding: 13px;
+
+}
+
+#footimg img{
+
+    width: 70%;
+    height: 90%;
+
+}
+
+#footaccess{
+
+    display: grid;
+    gap: 0;
+
+}
+
+#footaccess a{
+
+    text-decoration: none;
+    color: white;
+
+}
+
+#media{
+
+    display: grid;
+
+}
+
+
+/* TABLET RESPONSIVENESS */
+@media (max-width: 768px) {
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        padding: 10px;
+    }
+
+    #navtext {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    #navtext img {
+        margin-right: 0;
+    }
+
+    ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #logo {
+        justify-content: center;
+    }
+
+    #hero {
+        padding: 40px 20px;
+        background-position: center;
+    }
+
+    #herotext h1 {
+        font-size: 40px;
+    }
+
+    #cardbox {
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 10px;
+    }
+
+    .card {
+        width: 40%;
+        height: auto;
+    }
+
+    .reviewcard {
+        width: 40%;
+        height: auto;
+        padding: 15px;
+    }
+
+    #reviewbox {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .acc {
+        height: auto;
+        padding: 10px;
+    }
+
+    .reviewcard img {
+        height: auto;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+    }
+
+    footer {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    #footimg {
+        width: 40%;
+    }
+}
+
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 480px) {
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    ul {
+        gap: 12px;
+        font-size: 13px;
+    }
+
+    nav input {
+        width: 160px;
+    }
+
+    #hero {
+        padding: 35px 15px;
+        min-height: 250px;
+    }
+
+    #herotext h1 {
+        font-size: 30px;
+    }
+
+    #herotext h5 {
+        font-size: 14px;
+    }
+
+    #hero button {
+        width: 120px;
+        height: 45px;
+        margin-top: 25px;
+    }
+
+    #imghead {
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    #cardbox {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .card {
+        width: 85%;
+        height: auto;
+        border-radius: 15px;
+    }
+
+    .card img {
+        width: 100%;
+    }
+
+    #reviewhead {
+        margin-left: 10px;
+    }
+
+    #reviewbox {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .reviewcard {
+        width: 85%;
+        height: auto;
+        border-radius: 15px;
+    }
+
+    .acc {
+        height: auto;
+    }
+
+    .reviewcard img {
+        width: 50%;
+        height: auto;
+    }
+
+    footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    #footimg {
+        width: 80%;
+    }
+
+    #footimg img {
+        width: 60%;
+    }
+
+    #footaccess,
+    #media {
+        gap: 10px;
+    }
+}
